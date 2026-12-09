@@ -1,45 +1,30 @@
-# Maven
+# Compilación y artefactos de Maven
 target/
 pom.xml.tag
 pom.xml.releaseBackup
 pom.xml.versionsBackup
-pom.xml.next
+pom.xml.properties
 release.properties
 dependency-reduced-pom.xml
 buildNumber.properties
 .mvn/timing.properties
 .mvn/wrapper/maven-wrapper.jar
 
-# Eclipse
+# Ficheros de configuración y credenciales (.properties)
+*.properties
+!src/main/resources/application.properties.example
+!src/main/resources/db.properties.example
+
+# IDEs (Eclipse, IntelliJ IDEA, VS Code)
 .classpath
 .project
 .settings/
-bin/
-.metadata/
-tmp/
-*.tmp
-*.bak
-*.swp
-*~.nib
-local.properties
-.loadpath
-.recommenders
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
 
-# Compilados y paquetes Java
-*.class
-*.log
-*.jar
-*.war
-*.ear
-*.nar
-*.zip
-*.tar.gz
-*.rar
-
-# Archivos del sistema (Windows)
+# Sistema operativo
+.DS_Store
 Thumbs.db
-ehthumbs.db
-Desktop.ini
-
-# Posibles archivos locales de configuración / credenciales si añades alguno
-*.local
