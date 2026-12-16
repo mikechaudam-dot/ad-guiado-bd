@@ -30,7 +30,7 @@ public final class Bd {
 	
 	private Bd() {} //No se instancia solo tienen un metodo estatico 
 	
-	public static Connection conexion() throws SQLException {
+	public static Connection conexionRodadura() throws SQLException {
 		return DriverManager.getConnection(
 				CFG.getProperty("bd.url").strip(),
 				CFG.getProperty("bd.usuario").strip(),
